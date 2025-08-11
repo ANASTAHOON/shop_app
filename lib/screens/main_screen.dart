@@ -92,7 +92,7 @@ class _MainScreenState extends State<MainScreen> {
                       ),
                       child: const Center(
                         child: Text(
-                          "Welcome to ShopSmart", // استبدل بالنص المترجم لو محتاج
+                          "Welcome to ShopSmart", 
                           style: TextStyle(
                             color: Colors.white,
                             fontSize: 24,
@@ -105,7 +105,7 @@ class _MainScreenState extends State<MainScreen> {
                   const SizedBox(height: 30),
                   Center(
                     child: Text(
-                      "ShopSmart", // اسم العلامة التجارية، مش محتاج ترجمة
+                      "ShopSmart", 
                       style: TextStyle(
                         color: isDark ? Colors.white : Colors.black,
                         fontSize: 24,
@@ -117,7 +117,7 @@ class _MainScreenState extends State<MainScreen> {
                   const SizedBox(height: 8),
                   Center(
                     child: Text(
-                      localizations.explore, // نص مترجم
+                      localizations.explore, 
                       style: TextStyle(
                         color: isDark ? Colors.white70 : Colors.black54,
                         fontSize: 14,
@@ -152,7 +152,7 @@ class _MainScreenState extends State<MainScreen> {
                             ),
                             child: Center(
                               child: Text(
-                                localizations.signUp, // نص مترجم
+                                localizations.signUp, 
                                 style: TextStyle(
                                   color: isDark ? Colors.white : Colors.black,
                                   fontFamily: 'NotoSansGeorgian',
@@ -182,7 +182,7 @@ class _MainScreenState extends State<MainScreen> {
                             ),
                             child: Center(
                               child: Text(
-                                localizations.logIn, // نص مترجم
+                                localizations.logIn, 
                                 style: TextStyle(
                                   color: isDark ? AppColors.primaryGradientEnd : Colors.white,
                                   fontFamily: 'NotoSansGeorgian',
