@@ -62,8 +62,8 @@ class _ShopSmartAppState extends State<ShopSmartApp> {
       themeMode: _themeMode,
       home: MainScreen(onThemeToggle: toggleTheme),
       supportedLocales: const [
-        Locale('en'), // الإنجليزية
-        Locale('ar'), // العربية
+        Locale('en'), 
+        Locale('ar'),
       ],
       localizationsDelegates: const [
         AppLocalizations.delegate,
@@ -77,7 +77,7 @@ class _ShopSmartAppState extends State<ShopSmartApp> {
             return supportedLocale;
           }
         }
-        return supportedLocales.first; // الافتراضي إنجليزي لو اللغة مش مدعومة
+        return supportedLocales.first; 
       },
     );
   }
