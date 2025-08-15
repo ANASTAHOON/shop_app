@@ -20,7 +20,7 @@ The app provides a **clean interface**, **smooth navigation**, and supports **lo
 
 ---
 
-## 📸 **Screenshots**  
+## 📸 **Screens**  
 
 - **Main Screen**  
 - **Create Account Screen**  
